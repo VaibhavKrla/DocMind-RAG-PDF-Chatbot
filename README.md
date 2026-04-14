@@ -1,6 +1,6 @@
 # 📖 DocMind — RAG PDF Chat Assistant
 
-🚀 Live Demo: https://your-app-url.streamlit.app
+🚀 Live Demo: https://docmind-rag-pdf-chatbot-7tza8c37tc97l6ffiatfpr.streamlit.app/
 
 DocMind is a simple app where you can upload a PDF and ask questions about it using AI.
 
