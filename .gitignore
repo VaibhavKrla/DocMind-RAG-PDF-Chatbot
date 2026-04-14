@@ -1,0 +1,37 @@
+# 🔐 Environment variables
+.env
+
+# 🐍 Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🧪 Virtual environments
+.venv/
+venv/
+
+# 📦 OS files
+.DS_Store
+
+# 📓 Jupyter
+.ipynb_checkpoints/
+
+# 🧠 Vector DB (IMPORTANT for RAG)
+chroma_db/
+chroma_db_*/
+*.db
+*.sqlite3
+
+# 🧾 Temp files
+*.log
+*.tmp
+
+# ⚙️ VS Code
+.vscode/
+
+# 🧪 Streamlit cache
+.streamlit/
+
+# 🧾 Uploaded files (optional)
+uploads/
